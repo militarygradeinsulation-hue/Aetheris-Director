@@ -1,0 +1,6 @@
+{
+  "name": "KinoForge Studio",
+  "description": "Professional AI video synthesis and multi-track non-linear editing workstation with real-time color grading, audio mixing, batch processing, and social media master export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
